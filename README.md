@@ -1,7 +1,7 @@
 ## Isabella Braz
 **"Engenheira de software"**
 
-olá, me chamo Isabella, sou carioca, natural do Rio de Janeiro, tenho 20 anos e estou cursando **engenharia de software** na universidade Unopar, atualmente no 5° período. Estou buscando evoluir e melhorar ainda mais o meu trabalho como desenvolvedora.
+Olá, me chamo Isabella, sou carioca, natural do Rio de Janeiro, tenho 20 anos e estou cursando **engenharia de software** na universidade Unopar, atualmente no 5° período. Estou buscando evoluir e melhorar ainda mais o meu trabalho como desenvolvedora.
 
  <a href="https://github.com/IsabellaBraz?tab=repositories&sort=stargazers">
         <img 
